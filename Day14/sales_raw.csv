@@ -1,0 +1,84 @@
+date,salesperson,product,category,quantity,revenue
+2026-04-18,Riley Kim,Widget Pro,Hardware,1,129.99
+2026-04-15,Alex Rivera,Widget Lite,Hardware,2,99.98
+2026-04-18,Maya Patel,Widget Pro,Hardware,5,649.95
+2026-04-17,Maya Patel,CloudSync,Software,1,29.99
+2026-04-13,Sam Chen,Widget Lite,Hardware,2,99.98
+2026-04-17,Alex Rivera,Widget Pro,Hardware,5,649.95
+2026-04-18,Jordan Lee,ProAssist,Services,5,2499.95
+2026-04-14,Priya Shah,CloudSync,Software,5,149.95
+2026-04-19,Alex Rivera,SupportPlus,Services,1,199.99
+2026-04-18,Priya Shah,CloudSync,Software,3,89.97
+2026-04-14,Maya Patel,Widget Lite,Hardware,3,149.97
+2026-04-13,Priya Shah,CloudSync,Software,1,29.99
+2026-04-19,Priya Shah,Gadget X,Hardware,5,999.95
+2026-04-19,Sam Chen,Widget Pro,Hardware,4,519.96
+2026-04-13,Sam Chen,CloudSync,Software,1,29.99
+2026-04-15,Priya Shah,SupportPlus,Services,5,999.95
+2026-04-17,Maya Patel,Widget Lite,Hardware,1,49.99
+2026-04-18,Maya Patel,Widget Lite,Hardware,3,149.97
+2026-04-19,Jordan Lee,Widget Lite,Hardware,1,49.99
+2026-04-15,Alex Rivera,CloudSync,Software,3,89.97
+2026-04-15,Riley Kim,Gadget X,Hardware,2,399.98
+2026-04-15,Sam Chen,ProAssist,Services,1,499.99
+2026-04-18,Riley Kim,Widget Lite,Hardware,5,249.95
+2026-04-14,Jordan Lee,Widget Lite,Hardware,4,199.96
+2026-04-15,Alex Rivera,ProAssist,Services,5,2499.95
+2026-04-18,Alex Rivera,Gadget X,Hardware,1,199.99
+2026-04-19,Jordan Lee,Widget Pro,Hardware,3,389.97
+2026-04-15,Sam Chen,Widget Pro,Hardware,2,259.98
+2026-04-18,Riley Kim,Gadget X,Hardware,2,399.98
+2026-04-16,Alex Rivera,CloudSync,Software,4,119.96
+2026-04-15,Riley Kim,Widget Lite,Hardware,2,99.98
+2026-04-17,Riley Kim,DataShield,Software,3,269.97
+2026-04-17,Jordan Lee,CloudSync,Software,5,149.95
+2026-04-15,Sam Chen,Widget Lite,Hardware,2,99.98
+2026-04-16,Maya Patel,Widget Pro,Hardware,1,129.99
+2026-04-14,Riley Kim,ProAssist,Services,2,999.98
+2026-04-16,Jordan Lee,DataShield,Software,1,89.99
+2026-04-16,Sam Chen,DataShield,Software,4,359.96
+2026-04-15,Riley Kim,DataShield,Software,1,89.99
+2026-04-18,Priya Shah,Widget Pro,Hardware,5,649.95
+2026-04-19,Maya Patel,ProAssist,Services,3,1499.97
+2026-04-15,Jordan Lee,CloudSync,Software,2,59.98
+2026-04-13,Sam Chen,ProAssist,Services,3,1499.97
+2026-04-19,Maya Patel,Widget Lite,Hardware,5,249.95
+2026-04-19,Riley Kim,ProAssist,Services,3,1499.97
+2026-04-17,Alex Rivera,DataShield,Software,2,179.98
+2026-04-15,Sam Chen,SupportPlus,Services,2,399.98
+2026-04-19,Sam Chen,DataShield,Software,1,89.99
+2026-04-15,Maya Patel,CloudSync,Software,1,29.99
+2026-04-15,Alex Rivera,SupportPlus,Services,3,599.97
+2026-04-13,Maya Patel,Widget Lite,Hardware,5,249.95
+2026-04-13,Maya Patel,ProAssist,Services,4,1999.96
+2026-04-19,Alex Rivera,DataShield,Software,2,179.98
+2026-04-18,Alex Rivera,CloudSync,Software,5,149.95
+2026-04-15,Jordan Lee,DataShield,Software,5,449.95
+2026-04-14,Riley Kim,DataShield,Software,2,179.98
+2026-04-15,Jordan Lee,CloudSync,Software,3,89.97
+2026-04-17,Alex Rivera,CloudSync,Software,1,29.99
+2026-04-14,Maya Patel,Widget Pro,Hardware,3,389.97
+2026-04-17,Sam Chen,DataShield,Software,2,179.98
+2026-04-14,Riley Kim,Widget Pro,Hardware,1,129.99
+2026-04-18,Maya Patel,Widget Pro,Hardware,2,259.98
+2026-04-13,Maya Patel,SupportPlus,Services,3,599.97
+2026-04-17,Riley Kim,Widget Lite,Hardware,3,149.97
+2026-04-16,Alex Rivera,Widget Lite,Hardware,5,249.95
+2026-04-18,Jordan Lee,DataShield,Software,5,449.95
+2026-04-14,Jordan Lee,SupportPlus,Services,4,799.96
+2026-04-14,Riley Kim,Widget Pro,Hardware,1,129.99
+2026-04-16,Jordan Lee,Gadget X,Hardware,4,799.96
+2026-04-16,Riley Kim,SupportPlus,Services,1,199.99
+2026-04-18,Maya Patel,ProAssist,Services,1,499.99
+2026-04-16,Maya Patel,ProAssist,Services,3,1499.97
+2026-04-14,Sam Chen,Widget Lite,Hardware,2,99.98
+2026-04-16,Alex Rivera,Widget Lite,Hardware,4,199.96
+2026-04-15,Maya Patel,CloudSync,Software,2,59.98
+2026-04-16,Maya Patel,SupportPlus,Services,5,999.95
+2026-04-13,Maya Patel,ProAssist,Services,5,2499.95
+2026-04-13,Alex Rivera,SupportPlus,Services,2,399.98
+2026-04-16,Alex Rivera,CloudSync,Software,4,119.96
+2026-04-19,Alex Rivera,CloudSync,Software,1,29.99
+2026-04-14, Maya Patel ,Widget Pro,Hardware,2,259.98
+,Alex Rivera,CloudSync,Software,1,29.99
+2026-04-17,,DataShield,Software,3,269.97

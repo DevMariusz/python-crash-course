@@ -1,0 +1,7 @@
+bill_amount = float(input("enter bill amount: "))
+tip=int(input("what percent tip-number only: "))
+print(f"bill amount: {bill_amount}")
+print(f"tip percent: {tip}")
+total_tip = bill_amount*(tip/100)
+print(f"tip= {total_tip}")
+print(f"total= {(bill_amount+total_tip):.2f}")

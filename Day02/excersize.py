@@ -1,0 +1,5 @@
+name = input("enter word: ")
+print(f"{name} has {len(name)} characters!")
+print(f"Backwards it's: {name[::-1]}")
+print(f"first letter is {name[0]} and last letter is {name[-1]}")
+print(name.capitalize())

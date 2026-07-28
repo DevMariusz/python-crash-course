@@ -1,0 +1,3 @@
+[2026-07-12 08:31] make code delete a task
+[2026-07-12 08:32] type quit to exit
+[2026-07-12 08:33] save list and exit

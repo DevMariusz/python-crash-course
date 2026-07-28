@@ -1,0 +1,5 @@
+name = input("What's your name? ")
+print(f"Nice to meet you, {name}.")
+print(f"Your name has {len(name)} letters in it.")
+print(f"In all caps, it looks like this: {name.upper()}")
+print(f"Backwards, it looks like this: {name[::-1]}")
